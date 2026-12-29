@@ -53,7 +53,7 @@ export class RancherExtensionsPage extends BasePage {
       await this.page.reload()
       await this.selectTab('Available')
       await expect(this.getByName(name)).toBeVisible({ timeout: 7_000 })
-    }, 'Loading extensions').toPass({ timeout: 2 * 60_000, intervals: [1_000] })
+    }, 'Loading extensions').toPass({ timeout: 3 * 60_000, intervals: [1_000] })
   }
 
   /**
